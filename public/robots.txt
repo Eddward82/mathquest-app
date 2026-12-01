@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://smartbloomai.org/sitemap.xml
+Sitemap: https://responsive-hall-399315.web.app/sitemap.xml
