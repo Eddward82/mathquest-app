@@ -282,6 +282,13 @@
     }
     .feature-card p { font-size: 0.95rem; color: var(--text-muted); line-height: 1.7; }
 
+    /* ── FREE GUIDES ────────────────────────────────────────────────────── */
+    a.guide-card { display: block; text-decoration: none; color: inherit; }
+    .guide-card ul { list-style: none; margin-top: 14px; }
+    .guide-card li { font-size: 0.92rem; color: var(--text-muted); padding: 4px 0; }
+    .guide-card li::before { content: "✓ "; color: var(--primary); font-weight: 800; }
+    .guide-more { margin-top: 18px; font-weight: 800; color: var(--primary); font-size: 0.95rem; }
+
     /* ── HOW IT WORKS ───────────────────────────────────────────────────── */
     .how-section { background: var(--white); }
     .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; }
@@ -428,7 +435,7 @@
     }
     .footer-top {
       display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1fr;
+      grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
       gap: 48px;
       margin-bottom: 48px;
     }
@@ -491,6 +498,7 @@
     <a href="#features">Features</a>
     <a href="#how">How it works</a>
     <a href="#pricing">Pricing</a>
+    <a href="#guides">Free Guides</a>
     <a href="#download" class="nav-cta">Download Free</a>
   </div>
   <div class="hamburger">
@@ -579,6 +587,43 @@
         <h3>Progress Tracking</h3>
         <p>See exactly how far you've come with detailed progress tracking across every topic. Know your strengths and focus on what matters most.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FREE GUIDES ─────────────────────────────────────────────────────────── -->
+<section class="section" id="guides">
+  <div class="section-inner">
+    <div class="section-tag">Free Guides</div>
+    <h2 class="section-title">Free GCSE Maths and<br />SAT Math revision guides</h2>
+    <p class="section-sub">Step-by-step methods, worked examples and practice questions, written by the MathQuest team. Read them free, then practise in the app.</p>
+
+    <div class="features-grid">
+      <a class="feature-card guide-card" href="https://www.smartbloomai.org/mathquest/gcse/">
+        <span class="feature-icon">🇬🇧</span>
+        <h3>GCSE Maths guides</h3>
+        <p>Clear methods for the topics that come up on every GCSE paper.</p>
+        <ul>
+          <li>Simultaneous equations</li>
+          <li>Factorising quadratics</li>
+          <li>Pythagoras' theorem</li>
+          <li>Trigonometry (SOHCAHTOA)</li>
+        </ul>
+        <div class="guide-more">All GCSE guides →</div>
+      </a>
+      <a class="feature-card guide-card" href="https://www.smartbloomai.org/mathquest/sat/">
+        <span class="feature-icon">🇺🇸</span>
+        <h3>SAT Math guides</h3>
+        <p>Fast strategies for every Digital SAT Math topic.</p>
+        <ul>
+          <li>Systems of equations</li>
+          <li>Percentages and percent change</li>
+          <li>Using Desmos on the SAT</li>
+          <li>Quadratics</li>
+          <li>Slope-intercept form</li>
+        </ul>
+        <div class="guide-more">All SAT guides →</div>
+      </a>
     </div>
   </div>
 </section>
@@ -688,6 +733,13 @@
           <li><a href="#how">How it works</a></li>
           <li><a href="#pricing">Pricing</a></li>
           <li><a href="#download">Download</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Free Guides</h4>
+        <ul>
+          <li><a href="https://www.smartbloomai.org/mathquest/gcse/">GCSE Maths</a></li>
+          <li><a href="https://www.smartbloomai.org/mathquest/sat/">SAT Math</a></li>
         </ul>
       </div>
       <div class="footer-col">
